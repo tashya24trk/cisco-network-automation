@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+running_config_before.xml
+running_config_after.xml
